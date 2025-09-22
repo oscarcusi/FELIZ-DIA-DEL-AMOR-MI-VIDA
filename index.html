@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PARA TI MI AMOR MAYESLI WARA...</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0812;
+      --card:#fff7f9;
+      --accent:#ff5c8a;
+      --glass: rgba(255,255,255,0.06);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Montserrat,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial}
+    body{
+      background: radial-gradient(1200px 600px at 10% 20%, #22102b 0%, transparent 15%), radial-gradient(900px 500px at 90% 85%, #2b1533 0%, transparent 12%), var(--bg);
+      overflow:hidden;
+      color:white;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      perspective:1200px;
+    }
+
+    .scene{
+      position:absolute;inset:0;pointer-events:none;
+      transform-style:preserve-3d;
+    }
+
+    .heart{
+      position:absolute;
+      width:80px;height:72px;
+      transform-style:preserve-3d;
+      left:50%;top:50%;
+      margin:-36px 0 0 -40px;
+      animation:float linear infinite;
+      filter:drop-shadow(0 10px 30px rgba(0,0,0,0.45));
+      opacity:0.95;
+    }
+
+    .heart .shape{
+      position:relative; width:100%; height:100%; transform-origin:center; background:var(--accent); border-radius:50% 50% 50% 50%/60% 60% 40% 40%;
+      transform:rotate(-45deg);
+    }
+    .heart .shape::before,
+    .heart .shape::after{
+      content:''; position:absolute; width:100%; height:100%; background:var(--accent); border-radius:50%; top:0; left:0;
+    }
+    .heart .shape::before{ left: -50%; }
+    .heart .shape::after{ top: -50%; }
+
+    .card{
+      position:relative; z-index:10; width:min(720px,92vw); max-width:900px; padding:36px;border-radius:20px; text-align:center;
+      background:linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+      backdrop-filter: blur(6px) saturate(120%);
+      box-shadow: 0 10px 40px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.02);
+      border:1px solid rgba(255,255,255,0.06);
+      transform: translateZ(40px) rotateX(6deg);
+    }
+    h1{margin:6px 0 18px 0;font-weight:800; letter-spacing:0.6px; font-size:clamp(20px,4vw,36px); color:var(--card);}
+    p.lead{margin:0 auto 22px; max-width:720px; font-weight:300; color:rgba(255,240,245,0.95); font-size:clamp(14px,2.2vw,18px)}
+
+    .big-heart{
+      width:120px;height:108px;margin:0 auto 18px; transform:translateZ(70px) rotateX(8deg);
+    }
+
+    .btn{
+      display:inline-block;padding:12px 28px;border-radius:999px;font-weight:700;border:none;cursor:pointer;font-size:16px;
+      background:linear-gradient(90deg,var(--accent),#ff8bb3); color:white; box-shadow: 0 8px 24px rgba(255,92,138,0.22);
+      transition:transform .18s ease, box-shadow .18s ease;
+    }
+    .btn:active{transform:translateY(2px) scale(.995)}
+
+    footer{position:fixed;left:18px;bottom:12px;color:rgba(255,255,255,0.18);font-size:13px}
+
+    @keyframes float{
+      0%{transform: translate3d(var(--x,0px), var(--y,0px), var(--z,0px)) rotateY(0) rotateX(0) scale(var(--s,1)); opacity:0}
+      8%{opacity:1}
+      50%{transform: translate3d(calc(var(--x) * 1.2), calc(var(--y) * -1.1), var(--z)) rotateY(180deg) rotateX(20deg) scale(calc(var(--s) * 1.02))}
+      100%{transform: translate3d(calc(var(--x)*1.6), calc(var(--y)*-2.6), calc(var(--z) + 160px)) rotateY(360deg) rotateX(50deg) scale(calc(var(--s) * 0.9)); opacity:0}
+    }
+
+    @media (max-width:520px){ .card{padding:20px;border-radius:14px} .big-heart{width:94px;height:84px} }
+  </style>
+</head>
+<body>
+  <div class="scene" aria-hidden="true">
+    <div class="heart" style="--x:-220px; --y:260px; --z:-80px; --s:.7; left:12%; top:78%; animation-duration:9s; animation-delay:0s"><div class="shape"></div></div>
+    <div class="heart" style="--x:180px; --y:220px; --z:-20px; --s:1.1; left:80%; top:64%; animation-duration:11s; animation-delay:1.2s"><div class="shape"></div></div>
+    <div class="heart" style="--x:-60px; --y:160px; --z:-40px; --s:.9; left:28%; top:44%; animation-duration:8.8s; animation-delay:.8s"><div class="shape"></div></div>
+    <div class="heart" style="--x:40px; --y:320px; --z:-120px; --s:.6; left:68%; top:86%; animation-duration:12s; animation-delay:2.4s"><div class="shape"></div></div>
+    <div class="heart" style="--x:0px; --y:40px; --z:0px; --s:1.4; left:50%; top:28%; animation-duration:7.2s; animation-delay:.2s"><div class="shape"></div></div>
+    <div class="heart" style="--x:120px; --y:180px; --z:-10px; --s:1; left:82%; top:28%; animation-duration:10.6s; animation-delay:1.6s"><div class="shape"></div></div>
+    <div class="heart" style="--x:-120px; --y:220px; --z:-60px; --s:.85; left:6%; top:34%; animation-duration:13s; animation-delay:3s"><div class="shape"></div></div>
+  </div>
+
+  <main class="card" role="main" aria-labelledby="titulo">
+    <div class="big-heart">
+      <div style="width:100%;height:100%;transform:rotate(-45deg);">
+        <svg viewBox="0 0 32 29.6" width="100%" height="100%" aria-hidden="true">
+          <path d="M23.6,0c-2.9,0-5.4,1.7-6.6,4.1C15.8,1.7,13.3,0,10.4,0C4.7,0,0,4.7,0,10.4c0,11.3,16,19.2,16,19.2s16-7.9,16-19.2C32,4.7,27.3,0,21.6,0z" fill="#ff6b93"/>
+        </svg>
+      </div>
+    </div>
+    <h1 id="titulo">Espero y te guste amor...</h1>
+    <p class="lead">Un pequeño detalle hecho con mucho cariño, para recordarte que siempre estas en mis
+        pensamientos y ligada a mi alma... Gracias por haber llegado a mi vida... Mayesli Wara...</p>
+
+    <button id="cta" class="btn" aria-label="Empezar">Empezar</button>
+  </main>
+
+  <footer>Creado con ❤</footer>
+
+  <script>
+    // Button behaviour: go to dedicatoria.html
+    const btn = document.getElementById('cta');
+    btn.addEventListener('click', ()=>{
+      window.location.href = 'dedicatoria.html';
+    });
+  </script>
+</body>
+</html>
